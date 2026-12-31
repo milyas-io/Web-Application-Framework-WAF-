@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Records</title>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="top">
+
+            <div>
+                <h1>Student Records</h1>
+
+                <div class="role">
+                    Current role: <%= role %>
+                </div>
+            </div>
+
+            <% if (role === "admin") { %>
+                <a class="add" href="/add">Add Student</a>
+            <% } %>
+
+        </div>
+
+        <table>
+
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Department</th>
+
+                <% if (role === "admin") { %>
+                    <th>Actions</th>
+                <% } %>
+            </tr>
+
+            <% students.forEach(student => { %>
+
+                <tr>
+
+                    <td><%= student.id %></td>
+                    <td><%= student.name %></td>
+                    <td><%= student.age %></td>
+                    <td><%= student.department %></td>
+
+                    <% if (role === "admin") { %>
+
+                        <td>
+
+                            <a class="edit" href="/edit/<%= student.id %>">
+                                Edit
+                            </a>
+
+                            <form action="/delete/<%= student.id %>" method="POST">
+
+                                <button class="remove" type="submit">
+                                    Remove
+                                </button>
+
+                            </form>
+
+                        </td>
+
+                    <% } %>
+
+                </tr>
+
+            <% }) %>
+
+        </table>
+
+    </div>
+
+</body>
+</html>

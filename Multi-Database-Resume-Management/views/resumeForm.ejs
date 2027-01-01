@@ -1,0 +1,309 @@
+
+<% 
+  const r = resume || {};
+  const val = (key) => r[key] || '';
+%>
+
+<!-- ========================================== -->
+<!-- RESUME FORM -->
+<!-- ========================================== -->
+
+<form
+  class="form-card"
+  method="POST"
+  action="<%= action %>"
+  enctype="multipart/form-data"
+>
+
+  <!-- ========================================== -->
+  <!-- PERSONAL INFORMATION -->
+  <!-- ========================================== -->
+
+  <div class="form-section">
+
+    <h2>Personal information</h2>
+
+    <div class="form-grid">
+
+      <label>
+        Full name *
+        <input name="fullName" value="<%= val('fullName') %>" required>
+      </label>
+
+      <label>
+        Email
+        <input type="email" name="email" value="<%= val('email') %>">
+      </label>
+
+      <label>
+        Contact number
+        <input name="contactNumber" value="<%= val('contactNumber') %>">
+      </label>
+
+      <label>
+        Date of birth
+        <input
+          type="date"
+          name="dateOfBirth"
+          value="<%= r.dateOfBirth ? new Date(r.dateOfBirth).toISOString().slice(0,10) : '' %>"
+        >
+      </label>
+
+      <label>
+        Website / LinkedIn
+        <input name="website" value="<%= val('website') %>">
+      </label>
+
+      <label>
+        Address
+        <input name="address" value="<%= val('address') %>">
+      </label>
+
+      <label class="full">
+        Profile image
+        <input type="file" name="image" accept=".jpg,.jpeg,.png,.webp">
+
+        <% if (r.image) { %>
+          <small>
+            Current:
+            <a href="<%= r.image %>" target="_blank">View image</a>
+          </small>
+        <% } %>
+      </label>
+
+      <label class="full">
+        Professional summary
+        <textarea name="summary" rows="4"><%= val('summary') %></textarea>
+      </label>
+
+      <label class="full">
+        Research statement
+        <textarea name="researchStatement" rows="3"><%= val('researchStatement') %></textarea>
+      </label>
+
+    </div>
+
+  </div>
+
+
+  <!-- ========================================== -->
+  <!-- EDUCATION -->
+  <!-- ========================================== -->
+
+  <div class="form-section">
+
+    <h2>Education</h2>
+
+    <p class="hint">
+      Add one entry per line using: Degree | Institution | Year | Grade
+    </p>
+
+    <textarea
+      name="qualificationsText"
+      id="qualificationsText"
+      rows="3"
+      placeholder="BS Computer Science | QAU | 2027 | 3.4"
+    ><%= (r.qualifications || []).map(x => [x.degree,x.institution,x.year,x.grade].join(' | ')).join('\n') %></textarea>
+
+    <input type="hidden" name="qualifications" id="qualifications">
+
+  </div>
+
+
+  <!-- ========================================== -->
+  <!-- CERTIFICATIONS -->
+  <!-- ========================================== -->
+
+  <div class="form-section">
+
+    <h2>Certifications</h2>
+
+    <p class="hint">
+      One per line: Certificate | Issuer | Year
+    </p>
+
+    <textarea
+      id="certificationsText"
+      rows="3"
+      placeholder="Python Certificate | IBM | 2025"
+    ><%= (r.certifications || []).map(x => [x.name,x.issuer,x.year].join(' | ')).join('\n') %></textarea>
+
+    <input type="hidden" name="certifications" id="certifications">
+
+  </div>
+
+
+  <!-- ========================================== -->
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <!-- ========================================== -->
+
+  <div class="form-section">
+
+    <h2>Professional experience</h2>
+
+    <p class="hint">
+      One per line: Position | Organization | Start date | End date | Description
+    </p>
+
+    <textarea
+      id="experienceText"
+      rows="4"
+      placeholder="Developer Intern | ABC | Jan 2025 | Jun 2025 | Worked on REST APIs"
+    ><%= (r.experience || []).map(x => [x.position,x.organization,x.startDate,x.endDate,x.description].join(' | ')).join('\n') %></textarea>
+
+    <input type="hidden" name="experience" id="experience">
+
+  </div>
+
+
+  <!-- ========================================== -->
+  <!-- SKILLS, LANGUAGES AND HOBBIES -->
+  <!-- ========================================== -->
+
+  <div class="form-section">
+
+    <h2>Skills, languages and hobbies</h2>
+
+    <div class="form-grid">
+
+      <label>
+        Skills (comma separated)
+        <input name="skills" value="<%= (r.skills || []).join(', ') %>">
+      </label>
+
+      <label>
+        Languages (comma separated)
+        <input name="languages" value="<%= (r.languages || []).join(', ') %>">
+      </label>
+
+      <label>
+        Hobbies (comma separated)
+        <input name="hobbies" value="<%= (r.hobbies || []).join(', ') %>">
+      </label>
+
+    </div>
+
+  </div>
+
+
+  <!-- ========================================== -->
+  <!-- PROJECTS -->
+  <!-- ========================================== -->
+
+  <div class="form-section">
+
+    <h2>Projects</h2>
+
+    <p class="hint">
+      One per line: Project name | Description | Link
+    </p>
+
+    <textarea
+      id="projectsText"
+      rows="3"
+    ><%= (r.projects || []).map(x => [x.name,x.description,x.link].join(' | ')).join('\n') %></textarea>
+
+    <input type="hidden" name="projects" id="projects">
+
+  </div>
+
+
+  <!-- ========================================== -->
+  <!-- SUPPORTING DOCUMENTS -->
+  <!-- ========================================== -->
+
+  <div class="form-section">
+
+    <h2>Supporting documents</h2>
+
+    <label>
+      Upload educational / experience certificates
+      <input
+        type="file"
+        name="documents"
+        multiple
+        accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.webp"
+      >
+    </label>
+
+    <% if (r.documents && r.documents.length) { %>
+
+      <p class="hint">Existing documents:</p>
+
+      <ul>
+        <% r.documents.forEach(doc => { %>
+          <li>
+            <a href="<%= doc %>" target="_blank">
+              <%= doc.split('/').pop() %>
+            </a>
+          </li>
+        <% }) %>
+      </ul>
+
+    <% } %>
+
+  </div>
+
+
+  <!-- ========================================== -->
+  <!-- SUBMIT BUTTON -->
+  <!-- ========================================== -->
+
+  <button class="button" type="submit">
+    <%= submitLabel %>
+  </button>
+
+</form>
+
+
+<!-- ========================================== -->
+<!-- FORM DATA CONVERSION -->
+<!-- ========================================== -->
+
+<script>
+
+  function convertRows(textId, hiddenId, count) {
+
+    const rows = document.getElementById(textId).value
+      .split('\\n')
+      .map(line => line.trim())
+      .filter(Boolean);
+
+    document.getElementById(hiddenId).value = JSON.stringify(
+      rows.map(line => {
+
+        const parts = line.split('|').map(value => value.trim());
+
+        const keys =
+          count === 4
+            ? ['degree', 'institution', 'year', 'grade']
+            : count === 5
+              ? ['position', 'organization', 'startDate', 'endDate', 'description']
+              : count === 3 && hiddenId === 'certifications'
+                ? ['name', 'issuer', 'year']
+                : ['name', 'description', 'link'];
+
+        return Object.fromEntries(
+          keys.map((key, index) => [key, parts[index] || ''])
+        );
+
+      })
+    );
+
+  }
+
+
+  // ==========================================
+  // FORM SUBMISSION EVENT
+  // ==========================================
+
+  document.querySelector('form').addEventListener('submit', () => {
+
+    convertRows('qualificationsText', 'qualifications', 4);
+    convertRows('certificationsText', 'certifications', 3);
+    convertRows('experienceText', 'experience', 5);
+    convertRows('projectsText', 'projects', 3);
+
+  });
+
+</script>

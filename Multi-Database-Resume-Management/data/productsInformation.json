@@ -1,0 +1,7002 @@
+[
+  {
+    "productName": "Pasta",
+    "firmName": "Bake Parlour",
+    "price": 120,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Tapal",
+    "price": 350,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "National Foods",
+    "price": 750,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Vital Tea",
+    "price": 1250,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Shan Foods",
+    "price": 145,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Kolson",
+    "price": 500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Nestle Pakistan",
+    "price": 900,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Shezan",
+    "price": 1500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Unilever Pakistan",
+    "price": 220,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Dalda",
+    "price": 650,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Youngs",
+    "price": 1100,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Habib Oil",
+    "price": 120,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Mitchells",
+    "price": 350,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Bake Parlour",
+    "price": 750,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Tapal",
+    "price": 1250,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "National Foods",
+    "price": 145,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Vital Tea",
+    "price": 500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Shan Foods",
+    "price": 900,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Kolson",
+    "price": 1500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Nestle Pakistan",
+    "price": 220,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Shezan",
+    "price": 650,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Unilever Pakistan",
+    "price": 1100,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Dalda",
+    "price": 120,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Youngs",
+    "price": 350,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Habib Oil",
+    "price": 750,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Mitchells",
+    "price": 1250,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Bake Parlour",
+    "price": 145,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Vital Tea",
+    "price": 500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Shan Foods",
+    "price": 900,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Kolson",
+    "price": 1500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Nestle Pakistan",
+    "price": 220,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Shezan",
+    "price": 650,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Unilever Pakistan",
+    "price": 1100,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Dalda",
+    "price": 120,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Youngs",
+    "price": 350,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Habib Oil",
+    "price": 750,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Mitchells",
+    "price": 1250,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Bake Parlour",
+    "price": 145,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Tapal",
+    "price": 500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "National Foods",
+    "price": 900,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Vital Tea",
+    "price": 1500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Shan Foods",
+    "price": 220,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Kolson",
+    "price": 650,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Nestle Pakistan",
+    "price": 1100,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Shezan",
+    "price": 120,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Unilever Pakistan",
+    "price": 350,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Dalda",
+    "price": 750,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Youngs",
+    "price": 1250,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Habib Oil",
+    "price": 145,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Mitchells",
+    "price": 500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Bake Parlour",
+    "price": 900,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Tapal",
+    "price": 1500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "National Foods",
+    "price": 220,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Vital Tea",
+    "price": 650,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Nestle Pakistan",
+    "price": 1100,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Shezan",
+    "price": 120,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Unilever Pakistan",
+    "price": 350,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Dalda",
+    "price": 750,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Youngs",
+    "price": 1250,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Habib Oil",
+    "price": 145,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Mitchells",
+    "price": 500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Bake Parlour",
+    "price": 900,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Tapal",
+    "price": 1500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "National Foods",
+    "price": 220,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Vital Tea",
+    "price": 650,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Shan Foods",
+    "price": 1100,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Kolson",
+    "price": 120,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Nestle Pakistan",
+    "price": 350,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Shezan",
+    "price": 750,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Unilever Pakistan",
+    "price": 1250,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Dalda",
+    "price": 145,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Youngs",
+    "price": 500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Habib Oil",
+    "price": 900,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Mitchells",
+    "price": 1500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Bake Parlour",
+    "price": 220,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Tapal",
+    "price": 650,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "National Foods",
+    "price": 1100,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Vital Tea",
+    "price": 120,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Shan Foods",
+    "price": 350,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Kolson",
+    "price": 750,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Nestle Pakistan",
+    "price": 1250,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Dalda",
+    "price": 145,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Youngs",
+    "price": 500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Habib Oil",
+    "price": 900,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Mitchells",
+    "price": 1500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Bake Parlour",
+    "price": 220,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Tapal",
+    "price": 650,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "National Foods",
+    "price": 1100,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Vital Tea",
+    "price": 120,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Shan Foods",
+    "price": 350,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Kolson",
+    "price": 750,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Nestle Pakistan",
+    "price": 1250,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Shezan",
+    "price": 145,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Unilever Pakistan",
+    "price": 500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Dalda",
+    "price": 900,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Youngs",
+    "price": 1500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Habib Oil",
+    "price": 220,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Mitchells",
+    "price": 650,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Bake Parlour",
+    "price": 1100,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Tapal",
+    "price": 120,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "National Foods",
+    "price": 350,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Vital Tea",
+    "price": 750,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Shan Foods",
+    "price": 1250,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Kolson",
+    "price": 145,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Nestle Pakistan",
+    "price": 500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Shezan",
+    "price": 900,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Unilever Pakistan",
+    "price": 1500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Dalda",
+    "price": 220,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Mitchells",
+    "price": 650,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Bake Parlour",
+    "price": 1100,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Tapal",
+    "price": 120,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "National Foods",
+    "price": 350,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Vital Tea",
+    "price": 750,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Shan Foods",
+    "price": 1250,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Kolson",
+    "price": 145,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Nestle Pakistan",
+    "price": 500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Shezan",
+    "price": 900,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Unilever Pakistan",
+    "price": 1500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Dalda",
+    "price": 220,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Youngs",
+    "price": 650,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Habib Oil",
+    "price": 1100,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Mitchells",
+    "price": 120,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Bake Parlour",
+    "price": 350,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Tapal",
+    "price": 750,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "National Foods",
+    "price": 1250,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Vital Tea",
+    "price": 145,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Shan Foods",
+    "price": 500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Kolson",
+    "price": 900,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Nestle Pakistan",
+    "price": 1500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Shezan",
+    "price": 220,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Unilever Pakistan",
+    "price": 650,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Dalda",
+    "price": 1100,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Youngs",
+    "price": 120,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Habib Oil",
+    "price": 350,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Mitchells",
+    "price": 750,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "National Foods",
+    "price": 1250,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Vital Tea",
+    "price": 145,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Shan Foods",
+    "price": 500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Kolson",
+    "price": 900,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Nestle Pakistan",
+    "price": 1500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Shezan",
+    "price": 220,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Unilever Pakistan",
+    "price": 650,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Dalda",
+    "price": 1100,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Youngs",
+    "price": 120,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Habib Oil",
+    "price": 350,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Mitchells",
+    "price": 750,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Bake Parlour",
+    "price": 1250,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Tapal",
+    "price": 145,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "National Foods",
+    "price": 500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Vital Tea",
+    "price": 900,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Shan Foods",
+    "price": 1500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Kolson",
+    "price": 220,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Nestle Pakistan",
+    "price": 650,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Shezan",
+    "price": 1100,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Unilever Pakistan",
+    "price": 120,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Dalda",
+    "price": 350,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Youngs",
+    "price": 750,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Habib Oil",
+    "price": 1250,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Mitchells",
+    "price": 145,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Bake Parlour",
+    "price": 500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Tapal",
+    "price": 900,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "National Foods",
+    "price": 1500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Kolson",
+    "price": 220,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Nestle Pakistan",
+    "price": 650,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Shezan",
+    "price": 1100,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Unilever Pakistan",
+    "price": 120,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Dalda",
+    "price": 350,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Youngs",
+    "price": 750,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Habib Oil",
+    "price": 1250,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Mitchells",
+    "price": 145,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Bake Parlour",
+    "price": 500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Tapal",
+    "price": 900,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "National Foods",
+    "price": 1500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Vital Tea",
+    "price": 220,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Shan Foods",
+    "price": 650,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Kolson",
+    "price": 1100,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Nestle Pakistan",
+    "price": 120,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Shezan",
+    "price": 350,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Unilever Pakistan",
+    "price": 750,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Dalda",
+    "price": 1250,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Youngs",
+    "price": 145,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Habib Oil",
+    "price": 500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Mitchells",
+    "price": 900,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Bake Parlour",
+    "price": 1500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Tapal",
+    "price": 220,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "National Foods",
+    "price": 650,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Vital Tea",
+    "price": 1100,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Shan Foods",
+    "price": 120,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Kolson",
+    "price": 350,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Unilever Pakistan",
+    "price": 750,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Dalda",
+    "price": 1250,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Youngs",
+    "price": 145,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Habib Oil",
+    "price": 500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Mitchells",
+    "price": 900,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Bake Parlour",
+    "price": 1500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Tapal",
+    "price": 220,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "National Foods",
+    "price": 650,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Vital Tea",
+    "price": 1100,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Shan Foods",
+    "price": 120,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Kolson",
+    "price": 350,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Nestle Pakistan",
+    "price": 750,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Shezan",
+    "price": 1250,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Unilever Pakistan",
+    "price": 145,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Dalda",
+    "price": 500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Youngs",
+    "price": 900,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Habib Oil",
+    "price": 1500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Mitchells",
+    "price": 220,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Bake Parlour",
+    "price": 650,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Tapal",
+    "price": 1100,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "National Foods",
+    "price": 120,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Vital Tea",
+    "price": 350,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Shan Foods",
+    "price": 750,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Kolson",
+    "price": 1250,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Nestle Pakistan",
+    "price": 145,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Shezan",
+    "price": 500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Unilever Pakistan",
+    "price": 900,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Habib Oil",
+    "price": 1500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Mitchells",
+    "price": 220,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Bake Parlour",
+    "price": 650,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Tapal",
+    "price": 1100,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "National Foods",
+    "price": 120,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Vital Tea",
+    "price": 350,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Shan Foods",
+    "price": 750,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Kolson",
+    "price": 1250,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Nestle Pakistan",
+    "price": 145,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Shezan",
+    "price": 500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Unilever Pakistan",
+    "price": 900,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Dalda",
+    "price": 1500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Youngs",
+    "price": 220,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Habib Oil",
+    "price": 650,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Mitchells",
+    "price": 1100,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Bake Parlour",
+    "price": 120,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Tapal",
+    "price": 350,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "National Foods",
+    "price": 750,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Vital Tea",
+    "price": 1250,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Shan Foods",
+    "price": 145,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Kolson",
+    "price": 500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Nestle Pakistan",
+    "price": 900,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Shezan",
+    "price": 1500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Unilever Pakistan",
+    "price": 220,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Dalda",
+    "price": 650,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Youngs",
+    "price": 1100,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Habib Oil",
+    "price": 120,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Tapal",
+    "price": 350,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "National Foods",
+    "price": 750,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Vital Tea",
+    "price": 1250,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Shan Foods",
+    "price": 145,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Kolson",
+    "price": 500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Nestle Pakistan",
+    "price": 900,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Shezan",
+    "price": 1500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Unilever Pakistan",
+    "price": 220,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Dalda",
+    "price": 650,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Youngs",
+    "price": 1100,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Habib Oil",
+    "price": 120,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Mitchells",
+    "price": 350,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Bake Parlour",
+    "price": 750,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Tapal",
+    "price": 1250,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "National Foods",
+    "price": 145,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Vital Tea",
+    "price": 500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Shan Foods",
+    "price": 900,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Kolson",
+    "price": 1500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Nestle Pakistan",
+    "price": 220,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Shezan",
+    "price": 650,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Unilever Pakistan",
+    "price": 1100,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Dalda",
+    "price": 120,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Youngs",
+    "price": 350,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Habib Oil",
+    "price": 750,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Mitchells",
+    "price": 1250,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Bake Parlour",
+    "price": 145,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Tapal",
+    "price": 500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Shan Foods",
+    "price": 900,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Kolson",
+    "price": 1500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Nestle Pakistan",
+    "price": 220,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Shezan",
+    "price": 650,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Unilever Pakistan",
+    "price": 1100,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Dalda",
+    "price": 120,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Youngs",
+    "price": 350,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Habib Oil",
+    "price": 750,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Mitchells",
+    "price": 1250,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Bake Parlour",
+    "price": 145,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Tapal",
+    "price": 500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "National Foods",
+    "price": 900,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Vital Tea",
+    "price": 1500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Shan Foods",
+    "price": 220,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Kolson",
+    "price": 650,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Nestle Pakistan",
+    "price": 1100,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Shezan",
+    "price": 120,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Unilever Pakistan",
+    "price": 350,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Dalda",
+    "price": 750,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Youngs",
+    "price": 1250,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Habib Oil",
+    "price": 145,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Mitchells",
+    "price": 500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Bake Parlour",
+    "price": 900,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Tapal",
+    "price": 1500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "National Foods",
+    "price": 220,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Vital Tea",
+    "price": 650,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Shan Foods",
+    "price": 1100,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Shezan",
+    "price": 120,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Unilever Pakistan",
+    "price": 350,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Dalda",
+    "price": 750,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Youngs",
+    "price": 1250,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Habib Oil",
+    "price": 145,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Mitchells",
+    "price": 500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Bake Parlour",
+    "price": 900,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Tapal",
+    "price": 1500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "National Foods",
+    "price": 220,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Vital Tea",
+    "price": 650,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Shan Foods",
+    "price": 1100,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Kolson",
+    "price": 120,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Nestle Pakistan",
+    "price": 350,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Shezan",
+    "price": 750,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Unilever Pakistan",
+    "price": 1250,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Dalda",
+    "price": 145,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Youngs",
+    "price": 500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Habib Oil",
+    "price": 900,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Mitchells",
+    "price": 1500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Bake Parlour",
+    "price": 220,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Tapal",
+    "price": 650,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "National Foods",
+    "price": 1100,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Vital Tea",
+    "price": 120,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Shan Foods",
+    "price": 350,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Kolson",
+    "price": 750,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Nestle Pakistan",
+    "price": 1250,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Shezan",
+    "price": 145,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Youngs",
+    "price": 500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Habib Oil",
+    "price": 900,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Mitchells",
+    "price": 1500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Bake Parlour",
+    "price": 220,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Tapal",
+    "price": 650,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "National Foods",
+    "price": 1100,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Vital Tea",
+    "price": 120,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Shan Foods",
+    "price": 350,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Kolson",
+    "price": 750,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Nestle Pakistan",
+    "price": 1250,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Shezan",
+    "price": 145,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Unilever Pakistan",
+    "price": 500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Dalda",
+    "price": 900,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Youngs",
+    "price": 1500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Habib Oil",
+    "price": 220,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Mitchells",
+    "price": 650,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Bake Parlour",
+    "price": 1100,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Tapal",
+    "price": 120,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "National Foods",
+    "price": 350,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Vital Tea",
+    "price": 750,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Shan Foods",
+    "price": 1250,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Kolson",
+    "price": 145,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Nestle Pakistan",
+    "price": 500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Shezan",
+    "price": 900,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Unilever Pakistan",
+    "price": 1500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Dalda",
+    "price": 220,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Youngs",
+    "price": 650,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Bake Parlour",
+    "price": 1100,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Tapal",
+    "price": 120,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "National Foods",
+    "price": 350,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Vital Tea",
+    "price": 750,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Shan Foods",
+    "price": 1250,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Kolson",
+    "price": 145,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Nestle Pakistan",
+    "price": 500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Shezan",
+    "price": 900,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Unilever Pakistan",
+    "price": 1500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Dalda",
+    "price": 220,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Youngs",
+    "price": 650,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Habib Oil",
+    "price": 1100,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Mitchells",
+    "price": 120,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Bake Parlour",
+    "price": 350,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Tapal",
+    "price": 750,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "National Foods",
+    "price": 1250,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Vital Tea",
+    "price": 145,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Shan Foods",
+    "price": 500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Kolson",
+    "price": 900,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Nestle Pakistan",
+    "price": 1500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Shezan",
+    "price": 220,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Unilever Pakistan",
+    "price": 650,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Dalda",
+    "price": 1100,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Youngs",
+    "price": 120,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Habib Oil",
+    "price": 350,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Mitchells",
+    "price": 750,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Bake Parlour",
+    "price": 1250,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Vital Tea",
+    "price": 145,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Shan Foods",
+    "price": 500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Kolson",
+    "price": 900,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Nestle Pakistan",
+    "price": 1500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Shezan",
+    "price": 220,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Unilever Pakistan",
+    "price": 650,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Dalda",
+    "price": 1100,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Youngs",
+    "price": 120,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Habib Oil",
+    "price": 350,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Mitchells",
+    "price": 750,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Bake Parlour",
+    "price": 1250,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Tapal",
+    "price": 145,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "National Foods",
+    "price": 500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Vital Tea",
+    "price": 900,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Shan Foods",
+    "price": 1500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Kolson",
+    "price": 220,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Nestle Pakistan",
+    "price": 650,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Shezan",
+    "price": 1100,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Unilever Pakistan",
+    "price": 120,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Dalda",
+    "price": 350,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Youngs",
+    "price": 750,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Habib Oil",
+    "price": 1250,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Mitchells",
+    "price": 145,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Bake Parlour",
+    "price": 500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Tapal",
+    "price": 900,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "National Foods",
+    "price": 1500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Vital Tea",
+    "price": 220,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Nestle Pakistan",
+    "price": 650,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Shezan",
+    "price": 1100,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Unilever Pakistan",
+    "price": 120,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Dalda",
+    "price": 350,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Youngs",
+    "price": 750,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Habib Oil",
+    "price": 1250,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Mitchells",
+    "price": 145,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Bake Parlour",
+    "price": 500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Tapal",
+    "price": 900,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "National Foods",
+    "price": 1500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Vital Tea",
+    "price": 220,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Shan Foods",
+    "price": 650,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Kolson",
+    "price": 1100,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Nestle Pakistan",
+    "price": 120,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Shezan",
+    "price": 350,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Unilever Pakistan",
+    "price": 750,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Dalda",
+    "price": 1250,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Youngs",
+    "price": 145,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Habib Oil",
+    "price": 500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Mitchells",
+    "price": 900,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Bake Parlour",
+    "price": 1500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Tapal",
+    "price": 220,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "National Foods",
+    "price": 650,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Vital Tea",
+    "price": 1100,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Shan Foods",
+    "price": 120,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Kolson",
+    "price": 350,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Nestle Pakistan",
+    "price": 750,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Dalda",
+    "price": 1250,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Youngs",
+    "price": 145,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Habib Oil",
+    "price": 500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Mitchells",
+    "price": 900,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Bake Parlour",
+    "price": 1500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Tapal",
+    "price": 220,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "National Foods",
+    "price": 650,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Vital Tea",
+    "price": 1100,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Shan Foods",
+    "price": 120,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Kolson",
+    "price": 350,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Nestle Pakistan",
+    "price": 750,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Shezan",
+    "price": 1250,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Unilever Pakistan",
+    "price": 145,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Dalda",
+    "price": 500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Youngs",
+    "price": 900,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Habib Oil",
+    "price": 1500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Mitchells",
+    "price": 220,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Bake Parlour",
+    "price": 650,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Tapal",
+    "price": 1100,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "National Foods",
+    "price": 120,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Vital Tea",
+    "price": 350,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Shan Foods",
+    "price": 750,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Kolson",
+    "price": 1250,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Nestle Pakistan",
+    "price": 145,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Shezan",
+    "price": 500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Unilever Pakistan",
+    "price": 900,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Dalda",
+    "price": 1500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Mitchells",
+    "price": 220,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Bake Parlour",
+    "price": 650,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Tapal",
+    "price": 1100,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "National Foods",
+    "price": 120,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Vital Tea",
+    "price": 350,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Shan Foods",
+    "price": 750,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Kolson",
+    "price": 1250,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Nestle Pakistan",
+    "price": 145,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Shezan",
+    "price": 500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Unilever Pakistan",
+    "price": 900,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Dalda",
+    "price": 1500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Youngs",
+    "price": 220,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Habib Oil",
+    "price": 650,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Mitchells",
+    "price": 1100,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Bake Parlour",
+    "price": 120,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Tapal",
+    "price": 350,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "National Foods",
+    "price": 750,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Vital Tea",
+    "price": 1250,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Shan Foods",
+    "price": 145,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Kolson",
+    "price": 500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Nestle Pakistan",
+    "price": 900,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Shezan",
+    "price": 1500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Unilever Pakistan",
+    "price": 220,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Dalda",
+    "price": 650,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Youngs",
+    "price": 1100,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Habib Oil",
+    "price": 120,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Mitchells",
+    "price": 350,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "National Foods",
+    "price": 750,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Vital Tea",
+    "price": 1250,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Shan Foods",
+    "price": 145,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Kolson",
+    "price": 500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Nestle Pakistan",
+    "price": 900,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Shezan",
+    "price": 1500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Unilever Pakistan",
+    "price": 220,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Dalda",
+    "price": 650,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Youngs",
+    "price": 1100,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Habib Oil",
+    "price": 120,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Mitchells",
+    "price": 350,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Bake Parlour",
+    "price": 750,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Tapal",
+    "price": 1250,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "National Foods",
+    "price": 145,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Vital Tea",
+    "price": 500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Shan Foods",
+    "price": 900,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Kolson",
+    "price": 1500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Nestle Pakistan",
+    "price": 220,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Shezan",
+    "price": 650,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Unilever Pakistan",
+    "price": 1100,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Dalda",
+    "price": 120,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Youngs",
+    "price": 350,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Habib Oil",
+    "price": 750,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Mitchells",
+    "price": 1250,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Bake Parlour",
+    "price": 145,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Tapal",
+    "price": 500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "National Foods",
+    "price": 900,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Kolson",
+    "price": 1500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Nestle Pakistan",
+    "price": 220,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Shezan",
+    "price": 650,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Unilever Pakistan",
+    "price": 1100,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Dalda",
+    "price": 120,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Youngs",
+    "price": 350,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Habib Oil",
+    "price": 750,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Mitchells",
+    "price": 1250,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Bake Parlour",
+    "price": 145,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Tapal",
+    "price": 500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "National Foods",
+    "price": 900,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Vital Tea",
+    "price": 1500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Shan Foods",
+    "price": 220,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Kolson",
+    "price": 650,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Nestle Pakistan",
+    "price": 1100,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Shezan",
+    "price": 120,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Unilever Pakistan",
+    "price": 350,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Dalda",
+    "price": 750,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Youngs",
+    "price": 1250,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Habib Oil",
+    "price": 145,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Mitchells",
+    "price": 500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Bake Parlour",
+    "price": 900,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Tapal",
+    "price": 1500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "National Foods",
+    "price": 220,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Vital Tea",
+    "price": 650,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Shan Foods",
+    "price": 1100,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Kolson",
+    "price": 120,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Unilever Pakistan",
+    "price": 350,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Dalda",
+    "price": 750,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Youngs",
+    "price": 1250,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Habib Oil",
+    "price": 145,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Mitchells",
+    "price": 500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Bake Parlour",
+    "price": 900,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Tapal",
+    "price": 1500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "National Foods",
+    "price": 220,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Vital Tea",
+    "price": 650,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Shan Foods",
+    "price": 1100,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Kolson",
+    "price": 120,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Nestle Pakistan",
+    "price": 350,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Shezan",
+    "price": 750,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Unilever Pakistan",
+    "price": 1250,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Dalda",
+    "price": 145,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Youngs",
+    "price": 500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Habib Oil",
+    "price": 900,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Mitchells",
+    "price": 1500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Bake Parlour",
+    "price": 220,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Tapal",
+    "price": 650,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "National Foods",
+    "price": 1100,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Vital Tea",
+    "price": 120,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Shan Foods",
+    "price": 350,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Kolson",
+    "price": 750,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Nestle Pakistan",
+    "price": 1250,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Shezan",
+    "price": 145,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Unilever Pakistan",
+    "price": 500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Habib Oil",
+    "price": 900,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Mitchells",
+    "price": 1500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Bake Parlour",
+    "price": 220,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Tapal",
+    "price": 650,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "National Foods",
+    "price": 1100,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Vital Tea",
+    "price": 120,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Shan Foods",
+    "price": 350,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Kolson",
+    "price": 750,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Nestle Pakistan",
+    "price": 1250,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Shezan",
+    "price": 145,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Unilever Pakistan",
+    "price": 500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Dalda",
+    "price": 900,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Youngs",
+    "price": 1500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Habib Oil",
+    "price": 220,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Mitchells",
+    "price": 650,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Bake Parlour",
+    "price": 1100,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Tapal",
+    "price": 120,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "National Foods",
+    "price": 350,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Vital Tea",
+    "price": 750,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Shan Foods",
+    "price": 1250,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Kolson",
+    "price": 145,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Nestle Pakistan",
+    "price": 500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Shezan",
+    "price": 900,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Unilever Pakistan",
+    "price": 1500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Dalda",
+    "price": 220,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Youngs",
+    "price": 650,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Habib Oil",
+    "price": 1100,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Tapal",
+    "price": 120,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "National Foods",
+    "price": 350,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Vital Tea",
+    "price": 750,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Shan Foods",
+    "price": 1250,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Kolson",
+    "price": 145,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Nestle Pakistan",
+    "price": 500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Shezan",
+    "price": 900,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Unilever Pakistan",
+    "price": 1500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Dalda",
+    "price": 220,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Youngs",
+    "price": 650,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Habib Oil",
+    "price": 1100,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Mitchells",
+    "price": 120,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Bake Parlour",
+    "price": 350,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Tapal",
+    "price": 750,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "National Foods",
+    "price": 1250,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Vital Tea",
+    "price": 145,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Shan Foods",
+    "price": 500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Kolson",
+    "price": 900,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Nestle Pakistan",
+    "price": 1500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Shezan",
+    "price": 220,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Unilever Pakistan",
+    "price": 650,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Dalda",
+    "price": 1100,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Youngs",
+    "price": 120,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Habib Oil",
+    "price": 350,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Mitchells",
+    "price": 750,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Bake Parlour",
+    "price": 1250,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Tapal",
+    "price": 145,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Shan Foods",
+    "price": 500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Kolson",
+    "price": 900,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Nestle Pakistan",
+    "price": 1500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Shezan",
+    "price": 220,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Unilever Pakistan",
+    "price": 650,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Dalda",
+    "price": 1100,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Youngs",
+    "price": 120,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Habib Oil",
+    "price": 350,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Mitchells",
+    "price": 750,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Bake Parlour",
+    "price": 1250,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Tapal",
+    "price": 145,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "National Foods",
+    "price": 500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Vital Tea",
+    "price": 900,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Shan Foods",
+    "price": 1500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Kolson",
+    "price": 220,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Nestle Pakistan",
+    "price": 650,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Shezan",
+    "price": 1100,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Unilever Pakistan",
+    "price": 120,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Dalda",
+    "price": 350,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Youngs",
+    "price": 750,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Habib Oil",
+    "price": 1250,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Mitchells",
+    "price": 145,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Bake Parlour",
+    "price": 500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Tapal",
+    "price": 900,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "National Foods",
+    "price": 1500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Vital Tea",
+    "price": 220,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Shan Foods",
+    "price": 650,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Shezan",
+    "price": 1100,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Unilever Pakistan",
+    "price": 120,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Dalda",
+    "price": 350,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Youngs",
+    "price": 750,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Habib Oil",
+    "price": 1250,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Mitchells",
+    "price": 145,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Bake Parlour",
+    "price": 500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Tapal",
+    "price": 900,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "National Foods",
+    "price": 1500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Vital Tea",
+    "price": 220,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Shan Foods",
+    "price": 650,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Kolson",
+    "price": 1100,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Nestle Pakistan",
+    "price": 120,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Shezan",
+    "price": 350,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Unilever Pakistan",
+    "price": 750,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Dalda",
+    "price": 1250,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Youngs",
+    "price": 145,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Habib Oil",
+    "price": 500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Mitchells",
+    "price": 900,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Bake Parlour",
+    "price": 1500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Tapal",
+    "price": 220,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "National Foods",
+    "price": 650,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Vital Tea",
+    "price": 1100,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Shan Foods",
+    "price": 120,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Kolson",
+    "price": 350,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Nestle Pakistan",
+    "price": 750,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Shezan",
+    "price": 1250,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Youngs",
+    "price": 145,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Habib Oil",
+    "price": 500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Mitchells",
+    "price": 900,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Bake Parlour",
+    "price": 1500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Tapal",
+    "price": 220,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "National Foods",
+    "price": 650,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Vital Tea",
+    "price": 1100,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Shan Foods",
+    "price": 120,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Kolson",
+    "price": 350,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Nestle Pakistan",
+    "price": 750,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Shezan",
+    "price": 1250,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Unilever Pakistan",
+    "price": 145,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Dalda",
+    "price": 500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Youngs",
+    "price": 900,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Habib Oil",
+    "price": 1500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Mitchells",
+    "price": 220,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Bake Parlour",
+    "price": 650,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Tapal",
+    "price": 1100,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "National Foods",
+    "price": 120,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Vital Tea",
+    "price": 350,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Shan Foods",
+    "price": 750,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Kolson",
+    "price": 1250,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Nestle Pakistan",
+    "price": 145,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Shezan",
+    "price": 500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Unilever Pakistan",
+    "price": 900,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Dalda",
+    "price": 1500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Youngs",
+    "price": 220,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Bake Parlour",
+    "price": 650,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Tapal",
+    "price": 1100,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "National Foods",
+    "price": 120,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Vital Tea",
+    "price": 350,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Shan Foods",
+    "price": 750,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Kolson",
+    "price": 1250,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Nestle Pakistan",
+    "price": 145,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Shezan",
+    "price": 500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Unilever Pakistan",
+    "price": 900,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Dalda",
+    "price": 1500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Youngs",
+    "price": 220,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Habib Oil",
+    "price": 650,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Mitchells",
+    "price": 1100,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Bake Parlour",
+    "price": 120,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Tapal",
+    "price": 350,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "National Foods",
+    "price": 750,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Vital Tea",
+    "price": 1250,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Shan Foods",
+    "price": 145,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Kolson",
+    "price": 500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Nestle Pakistan",
+    "price": 900,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Shezan",
+    "price": 1500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Unilever Pakistan",
+    "price": 220,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Dalda",
+    "price": 650,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Youngs",
+    "price": 1100,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Habib Oil",
+    "price": 120,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Mitchells",
+    "price": 350,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Bake Parlour",
+    "price": 750,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Vital Tea",
+    "price": 1250,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Shan Foods",
+    "price": 145,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Kolson",
+    "price": 500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Nestle Pakistan",
+    "price": 900,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Shezan",
+    "price": 1500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Unilever Pakistan",
+    "price": 220,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Dalda",
+    "price": 650,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Youngs",
+    "price": 1100,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Habib Oil",
+    "price": 120,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Mitchells",
+    "price": 350,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Bake Parlour",
+    "price": 750,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Tapal",
+    "price": 1250,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "National Foods",
+    "price": 145,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Vital Tea",
+    "price": 500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Shan Foods",
+    "price": 900,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Kolson",
+    "price": 1500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Nestle Pakistan",
+    "price": 220,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Shezan",
+    "price": 650,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Unilever Pakistan",
+    "price": 1100,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Dalda",
+    "price": 120,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Youngs",
+    "price": 350,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Habib Oil",
+    "price": 750,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Mitchells",
+    "price": 1250,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Bake Parlour",
+    "price": 145,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Tapal",
+    "price": 500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "National Foods",
+    "price": 900,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Vital Tea",
+    "price": 1500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Nestle Pakistan",
+    "price": 220,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Shezan",
+    "price": 650,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Unilever Pakistan",
+    "price": 1100,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Dalda",
+    "price": 120,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Youngs",
+    "price": 350,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Habib Oil",
+    "price": 750,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Mitchells",
+    "price": 1250,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Bake Parlour",
+    "price": 145,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Tapal",
+    "price": 500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "National Foods",
+    "price": 900,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Vital Tea",
+    "price": 1500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Shan Foods",
+    "price": 220,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Kolson",
+    "price": 650,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Nestle Pakistan",
+    "price": 1100,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Shezan",
+    "price": 120,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Unilever Pakistan",
+    "price": 350,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Dalda",
+    "price": 750,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Youngs",
+    "price": 1250,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Habib Oil",
+    "price": 145,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Mitchells",
+    "price": 500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Bake Parlour",
+    "price": 900,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Tapal",
+    "price": 1500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "National Foods",
+    "price": 220,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Vital Tea",
+    "price": 650,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Shan Foods",
+    "price": 1100,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Kolson",
+    "price": 120,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Nestle Pakistan",
+    "price": 350,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Dalda",
+    "price": 750,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Youngs",
+    "price": 1250,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Habib Oil",
+    "price": 145,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Mitchells",
+    "price": 500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Bake Parlour",
+    "price": 900,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Tapal",
+    "price": 1500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "National Foods",
+    "price": 220,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Vital Tea",
+    "price": 650,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Shan Foods",
+    "price": 1100,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Kolson",
+    "price": 120,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Nestle Pakistan",
+    "price": 350,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Shezan",
+    "price": 750,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Unilever Pakistan",
+    "price": 1250,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Dalda",
+    "price": 145,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Youngs",
+    "price": 500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Habib Oil",
+    "price": 900,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Mitchells",
+    "price": 1500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Bake Parlour",
+    "price": 220,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Tapal",
+    "price": 650,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "National Foods",
+    "price": 1100,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Vital Tea",
+    "price": 120,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Shan Foods",
+    "price": 350,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Kolson",
+    "price": 750,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Nestle Pakistan",
+    "price": 1250,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Shezan",
+    "price": 145,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Unilever Pakistan",
+    "price": 500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Dalda",
+    "price": 900,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Mitchells",
+    "price": 1500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Bake Parlour",
+    "price": 220,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Tapal",
+    "price": 650,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "National Foods",
+    "price": 1100,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Vital Tea",
+    "price": 120,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Shan Foods",
+    "price": 350,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Kolson",
+    "price": 750,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Nestle Pakistan",
+    "price": 1250,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Shezan",
+    "price": 145,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Unilever Pakistan",
+    "price": 500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Dalda",
+    "price": 900,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Youngs",
+    "price": 1500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Habib Oil",
+    "price": 220,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Mitchells",
+    "price": 650,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Bake Parlour",
+    "price": 1100,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Tapal",
+    "price": 120,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "National Foods",
+    "price": 350,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Vital Tea",
+    "price": 750,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Shan Foods",
+    "price": 1250,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Kolson",
+    "price": 145,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Nestle Pakistan",
+    "price": 500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Shezan",
+    "price": 900,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Unilever Pakistan",
+    "price": 1500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Dalda",
+    "price": 220,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Youngs",
+    "price": 650,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Habib Oil",
+    "price": 1100,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Mitchells",
+    "price": 120,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "National Foods",
+    "price": 350,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Vital Tea",
+    "price": 750,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Shan Foods",
+    "price": 1250,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Kolson",
+    "price": 145,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Nestle Pakistan",
+    "price": 500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Shezan",
+    "price": 900,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Unilever Pakistan",
+    "price": 1500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Dalda",
+    "price": 220,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Youngs",
+    "price": 650,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Habib Oil",
+    "price": 1100,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Mitchells",
+    "price": 120,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Bake Parlour",
+    "price": 350,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Tapal",
+    "price": 750,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "National Foods",
+    "price": 1250,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Vital Tea",
+    "price": 145,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Shan Foods",
+    "price": 500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Kolson",
+    "price": 900,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Nestle Pakistan",
+    "price": 1500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Shezan",
+    "price": 220,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Unilever Pakistan",
+    "price": 650,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Dalda",
+    "price": 1100,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Youngs",
+    "price": 120,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Habib Oil",
+    "price": 350,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Mitchells",
+    "price": 750,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Bake Parlour",
+    "price": 1250,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Tapal",
+    "price": 145,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "National Foods",
+    "price": 500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Kolson",
+    "price": 900,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Nestle Pakistan",
+    "price": 1500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Shezan",
+    "price": 220,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Unilever Pakistan",
+    "price": 650,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Dalda",
+    "price": 1100,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Youngs",
+    "price": 120,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Habib Oil",
+    "price": 350,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Mitchells",
+    "price": 750,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Bake Parlour",
+    "price": 1250,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Tapal",
+    "price": 145,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "National Foods",
+    "price": 500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Vital Tea",
+    "price": 900,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Shan Foods",
+    "price": 1500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Kolson",
+    "price": 220,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Nestle Pakistan",
+    "price": 650,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Shezan",
+    "price": 1100,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Unilever Pakistan",
+    "price": 120,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Dalda",
+    "price": 350,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Youngs",
+    "price": 750,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Habib Oil",
+    "price": 1250,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Mitchells",
+    "price": 145,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Bake Parlour",
+    "price": 500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Tapal",
+    "price": 900,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "National Foods",
+    "price": 1500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Vital Tea",
+    "price": 220,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Shan Foods",
+    "price": 650,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Kolson",
+    "price": 1100,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Unilever Pakistan",
+    "price": 120,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Dalda",
+    "price": 350,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Youngs",
+    "price": 750,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Habib Oil",
+    "price": 1250,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Mitchells",
+    "price": 145,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Bake Parlour",
+    "price": 500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Tapal",
+    "price": 900,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "National Foods",
+    "price": 1500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Vital Tea",
+    "price": 220,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Shan Foods",
+    "price": 650,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Kolson",
+    "price": 1100,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Nestle Pakistan",
+    "price": 120,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Shezan",
+    "price": 350,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Unilever Pakistan",
+    "price": 750,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Dalda",
+    "price": 1250,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Youngs",
+    "price": 145,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Habib Oil",
+    "price": 500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Mitchells",
+    "price": 900,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Bake Parlour",
+    "price": 1500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Tapal",
+    "price": 220,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "National Foods",
+    "price": 650,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Vital Tea",
+    "price": 1100,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Shan Foods",
+    "price": 120,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Kolson",
+    "price": 350,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Nestle Pakistan",
+    "price": 750,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Shezan",
+    "price": 1250,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Unilever Pakistan",
+    "price": 145,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Habib Oil",
+    "price": 500,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Mitchells",
+    "price": 900,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Bake Parlour",
+    "price": 1500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Tapal",
+    "price": 220,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "National Foods",
+    "price": 650,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Vital Tea",
+    "price": 1100,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Shan Foods",
+    "price": 120,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Kolson",
+    "price": 350,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Nestle Pakistan",
+    "price": 750,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Shezan",
+    "price": 1250,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Unilever Pakistan",
+    "price": 145,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Dalda",
+    "price": 500,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Youngs",
+    "price": 900,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Habib Oil",
+    "price": 1500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Mitchells",
+    "price": 220,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Bake Parlour",
+    "price": 650,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Tapal",
+    "price": 1100,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "National Foods",
+    "price": 120,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Vital Tea",
+    "price": 350,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Shan Foods",
+    "price": 750,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Kolson",
+    "price": 1250,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Nestle Pakistan",
+    "price": 145,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Shezan",
+    "price": 500,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Unilever Pakistan",
+    "price": 900,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Dalda",
+    "price": 1500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Youngs",
+    "price": 220,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Habib Oil",
+    "price": 650,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Tapal",
+    "price": 1100,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "National Foods",
+    "price": 120,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Vital Tea",
+    "price": 350,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Shan Foods",
+    "price": 750,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Kolson",
+    "price": 1250,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Nestle Pakistan",
+    "price": 145,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Shezan",
+    "price": 500,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Unilever Pakistan",
+    "price": 900,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Dalda",
+    "price": 1500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Youngs",
+    "price": 220,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Habib Oil",
+    "price": 650,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "Mitchells",
+    "price": 1100,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Bake Parlour",
+    "price": 120,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Tapal",
+    "price": 350,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "National Foods",
+    "price": 750,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Vital Tea",
+    "price": 1250,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Shan Foods",
+    "price": 145,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Kolson",
+    "price": 500,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Nestle Pakistan",
+    "price": 900,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Shezan",
+    "price": 1500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Unilever Pakistan",
+    "price": 220,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Dalda",
+    "price": 650,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Youngs",
+    "price": 1100,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Habib Oil",
+    "price": 120,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "Mitchells",
+    "price": 350,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Bake Parlour",
+    "price": 750,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Tapal",
+    "price": 1250,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Shan Foods",
+    "price": 145,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Pasta",
+    "firmName": "Kolson",
+    "price": 500,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Rice",
+    "firmName": "Nestle Pakistan",
+    "price": 900,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Flour",
+    "firmName": "Shezan",
+    "price": 1500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Sugar",
+    "firmName": "Unilever Pakistan",
+    "price": 220,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Cooking Oil",
+    "firmName": "Dalda",
+    "price": 650,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Milk Powder",
+    "firmName": "Youngs",
+    "price": 1100,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Tea",
+    "firmName": "Habib Oil",
+    "price": 120,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Coffee",
+    "firmName": "Mitchells",
+    "price": 350,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Biscuits",
+    "firmName": "Bake Parlour",
+    "price": 750,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Tomato Ketchup",
+    "firmName": "Tapal",
+    "price": 1250,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Mayonnaise",
+    "firmName": "National Foods",
+    "price": 145,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Noodles",
+    "firmName": "Vital Tea",
+    "price": 500,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Lentils",
+    "firmName": "Shan Foods",
+    "price": 900,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Chickpeas",
+    "firmName": "Kolson",
+    "price": 1500,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Cereal",
+    "firmName": "Nestle Pakistan",
+    "price": 220,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Corn Flakes",
+    "firmName": "Shezan",
+    "price": 650,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Jam",
+    "firmName": "Unilever Pakistan",
+    "price": 1100,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  },
+  {
+    "productName": "Honey",
+    "firmName": "Dalda",
+    "price": 120,
+    "quantity": 12,
+    "expiryDate": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "productName": "Salt",
+    "firmName": "Youngs",
+    "price": 350,
+    "quantity": 100,
+    "expiryDate": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "productName": "Black Pepper",
+    "firmName": "Habib Oil",
+    "price": 750,
+    "quantity": 50,
+    "expiryDate": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Juice",
+    "firmName": "Mitchells",
+    "price": 1250,
+    "quantity": 25,
+    "expiryDate": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Mineral Water",
+    "firmName": "Bake Parlour",
+    "price": 145,
+    "quantity": 150,
+    "expiryDate": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "productName": "Soap",
+    "firmName": "Tapal",
+    "price": 500,
+    "quantity": 65,
+    "expiryDate": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "productName": "Detergent",
+    "firmName": "National Foods",
+    "price": 900,
+    "quantity": 38,
+    "expiryDate": "2027-01-07T00:00:00.000Z"
+  },
+  {
+    "productName": "Shampoo",
+    "firmName": "Vital Tea",
+    "price": 1500,
+    "quantity": 200,
+    "expiryDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "productName": "Toothpaste",
+    "firmName": "Shan Foods",
+    "price": 220,
+    "quantity": 80,
+    "expiryDate": "2027-05-22T00:00:00.000Z"
+  },
+  {
+    "productName": "Spaghetti",
+    "firmName": "Shezan",
+    "price": 650,
+    "quantity": 49,
+    "expiryDate": "2027-11-23T00:00:00.000Z"
+  }
+]

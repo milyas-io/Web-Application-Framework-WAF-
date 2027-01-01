@@ -1,0 +1,12 @@
+const router = require('express').Router();
+const controller = require('../controllers/productController');
+const importController = require('../controllers/productImportController');
+router.get('/', controller.getAllProducts);
+router.get('/price-range', controller.getByPriceRange);
+router.get('/expired', controller.getExpiredProducts);
+router.get('/low-quantity', controller.getLowQuantityProducts);
+router.get('/firm/:firmName', controller.getByFirm);
+router.delete('/expired', controller.deleteExpiredProducts);
+router.patch('/firm/:firmName/price', controller.updateFirmPrice);
+router.post('/import', importController.importProducts);
+module.exports = router;

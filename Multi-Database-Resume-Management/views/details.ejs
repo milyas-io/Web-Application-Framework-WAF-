@@ -1,0 +1,174 @@
+<%- include('partials/header', { title }) %>
+
+<div class="page-heading">
+    <div>
+        <p class="eyebrow">FULL RESUME</p>
+        <h1><%= resume.fullName %></h1>
+        <p class="muted"><%= resume.email || '' %></p>
+    </div>
+
+    <div class="actions">
+        <a class="button secondary" href="/resumes">All CVs</a>
+        <a class="button" href="/resumes/<%= resume._id %>/edit">Update</a>
+    </div>
+</div>
+
+<article class="detail-card">
+
+    <div class="profile-head">
+
+        <% if (resume.image) { %>
+            <img class="profile-image" src="<%= resume.image %>" alt="Profile image">
+        <% } %>
+
+        <div>
+            <h2><%= resume.fullName %></h2>
+            <p><%= resume.contactNumber || 'Contact not provided' %></p>
+            <p><%= resume.email || 'Email not provided' %></p>
+            <p><%= resume.address || '' %></p>
+
+            <% if (resume.website) { %>
+                <a href="<%= resume.website %>" target="_blank" rel="noopener">
+                    Website / Profile
+                </a>
+            <% } %>
+        </div>
+
+    </div>
+
+
+    <section>
+        <h2>Professional summary</h2>
+        <p class="preserve"><%= resume.summary || 'Not provided.' %></p>
+    </section>
+
+
+    <section>
+        <h2>Research statement</h2>
+        <p class="preserve"><%= resume.researchStatement || 'Not provided.' %></p>
+    </section>
+
+
+    <section>
+        <h2>Qualifications</h2>
+
+        <% if (resume.qualifications.length) { %>
+            <ul>
+                <% resume.qualifications.forEach(x => { %>
+                    <li>
+                        <strong><%= x.degree %></strong> —
+                        <%= x.institution %> (<%= x.year %>)
+                        <%= x.grade ? '· ' + x.grade : '' %>
+                    </li>
+                <% }) %>
+            </ul>
+        <% } else { %>
+            <p>Not provided.</p>
+        <% } %>
+    </section>
+
+
+    <section>
+        <h2>Certifications</h2>
+
+        <ul>
+            <% resume.certifications.forEach(x => { %>
+                <li>
+                    <strong><%= x.name %></strong> —
+                    <%= x.issuer %> (<%= x.year %>)
+                </li>
+            <% }) %>
+        </ul>
+
+        <% if (!resume.certifications.length) { %>
+            <p>Not provided.</p>
+        <% } %>
+    </section>
+
+
+    <section>
+        <h2>Professional experience</h2>
+
+        <% if (resume.experience.length) { %>
+
+            <% resume.experience.forEach(x => { %>
+                <div class="entry">
+                    <h3><%= x.position %> — <%= x.organization %></h3>
+                    <p class="muted"><%= x.startDate %> to <%= x.endDate %></p>
+                    <p><%= x.description %></p>
+                </div>
+            <% }) %>
+
+        <% } else { %>
+            <p>Not provided.</p>
+        <% } %>
+    </section>
+
+
+    <section>
+        <h2>Skills</h2>
+        <p><%= resume.skills.join(', ') || 'Not provided.' %></p>
+    </section>
+
+    <section>
+        <h2>Languages</h2>
+        <p><%= resume.languages.join(', ') || 'Not provided.' %></p>
+    </section>
+
+    <section>
+        <h2>Hobbies</h2>
+        <p><%= resume.hobbies.join(', ') || 'Not provided.' %></p>
+    </section>
+
+
+    <section>
+        <h2>Projects</h2>
+
+        <% if (resume.projects.length) { %>
+            <ul>
+                <% resume.projects.forEach(x => { %>
+                    <li>
+                        <strong><%= x.name %></strong> —
+                        <%= x.description %>
+
+                        <% if (x.link) { %>
+                            <a href="<%= x.link %>" target="_blank" rel="noopener">
+                                Project link
+                            </a>
+                        <% } %>
+                    </li>
+                <% }) %>
+            </ul>
+        <% } else { %>
+            <p>Not provided.</p>
+        <% } %>
+    </section>
+
+
+    <section>
+        <h2>Uploaded documents</h2>
+
+        <% if (resume.documents.length) { %>
+            <ul>
+                <% resume.documents.forEach(doc => { %>
+                    <li>
+                        <a href="<%= doc %>" target="_blank">
+                            <%= doc.split('/').pop() %>
+                        </a>
+                    </li>
+                <% }) %>
+            </ul>
+        <% } else { %>
+            <p>No documents uploaded.</p>
+        <% } %>
+    </section>
+
+
+    <p class="muted">
+        Created: <%= new Date(resume.createdAt).toLocaleString() %>
+        · Last updated: <%= new Date(resume.updatedAt).toLocaleString() %>
+    </p>
+
+</article>
+
+<%- include('partials/footer') %>
